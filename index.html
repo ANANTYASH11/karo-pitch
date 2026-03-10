@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karo Pitch | Pitch Your Startup to India's Top Investors</title>
+  <meta name="description" content="Karo Pitch helps early-stage founders across Bharat pitch directly to investors through curated pitch events." />
+  <meta name="keywords" content="startup pitch, investor connect, Bharat startups, D2C, MSME funding, KaroStartup" />
+  <meta property="og:title" content="Karo Pitch – Pitch Your Startup to India's Top Investors" />
+  <meta property="og:description" content="A platform where founders from Tier-2, Tier-3 cities can pitch their startups and raise funding." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <div class="loader-logo">🚀</div>
+      <div class="loader-text">Karo Pitch</div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="site-header" id="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#">
+        <div class="brand-mark">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M6 8L16 4L26 8V24L16 28L6 24V8Z" fill="url(#g1)"/><path d="M16 4V28M6 8L26 24M26 8L6 24" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><defs><linearGradient id="g1" x1="6" y1="4" x2="26" y2="28"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs></svg>
+        </div>
+        <span>Karo Pitch</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#how">How It Works</a>
+        <a href="#categories">Categories</a>
+        <a href="#investors">Investors</a>
+        <a href="#startups">Startups</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-sm btn-glow" href="#apply">Apply Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#how">How It Works</a>
+      <a href="#categories">Categories</a>
+      <a href="#investors">Investors</a>
+      <a href="#startups">Startups</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#apply">Apply Now</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="hero-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="particles" id="particles"></div>
+        <div class="grid-overlay"></div>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge animate-fade-up">
+            <span class="pulse"></span>
+            <span>🎯 Applications Open for Cohort 1</span>
+          </div>
+          <h1 class="animate-fade-up delay-1">
+            Pitch Your Startup to <br>
+            <span class="gradient-text typing-text">India's Top Investors</span>
+          </h1>
+          <p class="subtitle animate-fade-up delay-2">
+            Karo Pitch is the launchpad for Bharat's next unicorns. Whether you're from a metro or a small town, if you're building something real — we'll connect you with investors who believe in your vision.
+          </p>
+          <div class="hero-actions animate-fade-up delay-3">
+            <a class="btn btn-lg btn-glow" href="#apply">
+              <i class="fa-solid fa-rocket"></i>
+              Apply to Pitch
+            </a>
+            <a class="btn btn-glass btn-lg" href="#startups">
+              <i class="fa-solid fa-compass"></i>
+              Explore Startups
+            </a>
+          </div>
+          <div class="social-proof animate-fade-up delay-4">
+            <div class="avatars">
+              <img src="https://i.pravatar.cc/100?img=11" alt="Founder" loading="lazy" />
+              <img src="https://i.pravatar.cc/100?img=12" alt="Founder" loading="lazy" />
+              <img src="https://i.pravatar.cc/100?img=13" alt="Founder" loading="lazy" />
+              <img src="https://i.pravatar.cc/100?img=14" alt="Founder" loading="lazy" />
+              <span class="more">+50</span>
+            </div>
+            <p>Join <strong>50+ founders</strong> already in our pipeline</p>
+          </div>
+        </div>
+        <div class="hero-visual animate-fade-left delay-2">
+          <div class="floating-cards">
+            <div class="float-card card-1">
+              <i class="fa-solid fa-indian-rupee-sign"></i>
+              <div>
+                <strong>₹2.5 Cr</strong>
+                <span>Avg. Funding Goal</span>
+              </div>
+            </div>
+            <div class="float-card card-2">
+              <i class="fa-solid fa-user-tie"></i>
+              <div>
+                <strong>15+</strong>
+                <span>Active Investors</span>
+              </div>
+            </div>
+            <div class="float-card card-3">
+              <i class="fa-solid fa-layer-group"></i>
+              <div>
+                <strong>6</strong>
+                <span>Sectors Covered</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-mockup">
+            <div class="mockup-frame">
+              <div class="mockup-notch"></div>
+              <div class="mockup-screen">
+                <div class="pitch-preview">
+                  <div class="pitch-logo-wrap">
+                    <div class="pitch-logo">YS</div>
+                    <div class="live-badge">● LIVE</div>
+                  </div>
+                  <div class="pitch-info">
+                    <strong>YourStartup</strong>
+                    <span>D2C · Seed Stage · Jaipur</span>
+                  </div>
+                </div>
+                <div class="pitch-stats">
+                  <div><strong>₹45L</strong><span>MRR</span></div>
+                  <div><strong>3x</strong><span>Growth</span></div>
+                  <div><strong>₹2Cr</strong><span>Ask</span></div>
+                </div>
+                <div class="pitch-progress">
+                  <div class="progress-label">Funding Progress</div>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 65%"></div>
+                  </div>
+                  <div class="progress-text">65% of target raised</div>
+                </div>
+                <div class="pitch-actions">
+                  <button class="mock-btn primary">Invest Now</button>
+                  <button class="mock-btn">View Deck</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>Scroll to explore</span>
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-bar">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="stat-icon"><i class="fa-solid fa-calendar-check"></i></div>
+            <div class="stat-content">
+              <span class="stat-number" data-count="5">0</span>
+              <span class="stat-label">Years of Startup Storytelling</span>
+            </div>
+          </div>
+          <div class="stat">
+            <div class="stat-icon"><i class="fa-solid fa-newspaper"></i></div>
+            <div class="stat-content">
+              <span class="stat-number" data-count="1000">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Startup Stories Published</span>
+            </div>
+          </div>
+          <div class="stat">
+            <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+            <div class="stat-content">
+              <span class="stat-number" data-count="50">0</span><span class="stat-suffix">K+</span>
+              <span class="stat-label">Monthly Readers</span>
+            </div>
+          </div>
+          <div class="stat">
+            <div class="stat-icon"><i class="fa-solid fa-heart"></i></div>
+            <div class="stat-content">
+              <span class="stat-number" data-count="100">0</span><span class="stat-suffix">%</span>
+              <span class="stat-label">Founder-First Approach</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Us</span>
+          <h2>Why Karo Pitch?</h2>
+          <p class="section-desc">Bridging the gap between Bharat's founders and India's investors</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-content">
+            <div class="about-item">
+              <div class="about-icon problem">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+              </div>
+              <div class="about-text">
+                <h3>The Problem</h3>
+                <p>Thousands of founders in Tier-2, Tier-3 cities are building incredible businesses but lack access to investors, mentorship, and the visibility they deserve. Traditional fundraising favors metro founders with existing networks.</p>
+              </div>
+            </div>
+            <div class="about-item">
+              <div class="about-icon solution">
+                <i class="fa-solid fa-lightbulb"></i>
+              </div>
+              <div class="about-text">
+                <h3>Our Solution</h3>
+                <p>Karo Pitch creates a structured platform — like a closed-room investor pitch event — where selected startups present directly to relevant investors. No cold emails, no gatekeepers.</p>
+              </div>
+            </div>
+            <div class="about-item">
+              <div class="about-icon mission">
+                <i class="fa-solid fa-bullseye"></i>
+              </div>
+              <div class="about-text">
+                <h3>Our Mission</h3>
+                <p>To build India's most accessible startup discovery and funding platform, giving every deserving founder from Bharat a fair shot at growth capital and success.</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-visual">
+            <div class="vision-card">
+              <div class="vision-glow"></div>
+              <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+              <blockquote>
+                "Every founder deserves a chance to tell their story. Location shouldn't determine access to capital."
+              </blockquote>
+              <div class="quote-author">
+                <div class="author-avatar">KS</div>
+                <div>
+                  <strong>KaroStartup Team</strong>
+                  <span>Building for Bharat</span>
+                </div>
+              </div>
+            </div>
+            <div class="india-map">
+              <svg viewBox="0 0 200 220" class="map-svg">
+                <path class="map-path" d="M100,10 L130,30 L150,60 L160,100 L150,140 L130,170 L100,200 L70,170 L50,140 L40,100 L50,60 L70,30 Z" />
+                <circle class="map-dot" cx="100" cy="80" r="4" />
+                <circle class="map-dot" cx="70" cy="120" r="4" />
+                <circle class="map-dot" cx="130" cy="110" r="4" />
+                <circle class="map-dot" cx="90" cy="150" r="4" />
+                <circle class="map-dot" cx="110" cy="140" r="4" />
+              </svg>
+              <div class="map-label">Founders from across India</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Process</span>
+          <h2>How Karo Pitch Works</h2>
+          <p class="section-desc">A simple 4-step journey from application to funding</p>
+        </div>
+        <div class="steps-container">
+          <div class="steps-line"></div>
+          <div class="steps-grid">
+            <div class="step-card">
+              <div class="step-number">01</div>
+              <div class="step-icon">
+                <i class="fa-solid fa-file-arrow-up"></i>
+              </div>
+              <h3>Apply with Your Pitch Deck</h3>
+              <p>Submit your startup details, traction metrics, and a concise pitch deck through our simple application form.</p>
+              <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+            <div class="step-card">
+              <div class="step-number">02</div>
+              <div class="step-icon">
+                <i class="fa-solid fa-magnifying-glass-chart"></i>
+              </div>
+              <h3>Get Shortlisted</h3>
+              <p>Our curation team reviews your business model, market potential, team strength, and investor-readiness.</p>
+              <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+            <div class="step-card">
+              <div class="step-number">03</div>
+              <div class="step-icon">
+                <i class="fa-solid fa-person-chalkboard"></i>
+              </div>
+              <h3>Pitch Live to Investors</h3>
+              <p>Present your startup in a structured, professional pitch format to a curated panel of active investors.</p>
+              <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+            <div class="step-card">
+              <div class="step-number">04</div>
+              <div class="step-icon">
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+              <h3>Raise Funding & Scale</h3>
+              <p>Connect with interested investors, close your funding round, and accelerate your growth journey.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Eligibility</span>
+          <h2>Who Can Apply?</h2>
+          <p class="section-desc">We welcome founders from diverse sectors building real businesses</p>
+        </div>
+        <div class="categories-grid">
+          <div class="category-card">
+            <div class="category-icon">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+            <h3>D2C Brands</h3>
+            <p>Consumer products, fashion, beauty, food & beverages with direct customer relationships.</p>
+            <div class="category-tag">Popular</div>
+          </div>
+          <div class="category-card">
+            <div class="category-icon">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+            <h3>Consumer Startups</h3>
+            <p>Apps, platforms, and services solving everyday problems for Indian consumers.</p>
+          </div>
+          <div class="category-card">
+            <div class="category-icon">
+              <i class="fa-solid fa-industry"></i>
+            </div>
+            <h3>MSMEs</h3>
+            <p>Small and medium enterprises looking to scale operations with institutional funding.</p>
+            <div class="category-tag">High Demand</div>
+          </div>
+          <div class="category-card">
+            <div class="category-icon">
+              <i class="fa-solid fa-cloud"></i>
+            </div>
+            <h3>SaaS Startups</h3>
+            <p>B2B and B2C software solutions with recurring revenue models.</p>
+          </div>
+          <div class="category-card">
+            <div class="category-icon">
+              <i class="fa-solid fa-gears"></i>
+            </div>
+            <h3>Manufacturing</h3>
+            <p>Industrial, hardware, and production-focused businesses ready to scale.</p>
+          </div>
+          <div class="category-card">
+            <div class="category-icon">
+              <i class="fa-solid fa-map-location-dot"></i>
+            </div>
+            <h3>Bharat-Focused</h3>
+            <p>Startups solving problems unique to Tier-2, Tier-3 cities and rural India.</p>
+            <div class="category-tag special">Our Focus</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Investors Section -->
+    <section id="investors" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Investors</span>
+          <h2>Meet Investors Looking for the Next Big Startup</h2>
+          <p class="section-desc">Our investor network actively seeks early-stage opportunities from Bharat</p>
+        </div>
+        <div class="investors-grid">
+          <div class="investor-card">
+            <div class="investor-logo" style="background: linear-gradient(135deg, #6366f1, #8b5cf6);">AV</div>
+            <h4>Alpha Ventures</h4>
+            <p>Early-stage VC</p>
+            <div class="investor-tags">
+              <span>D2C</span>
+              <span>Consumer</span>
+            </div>
+          </div>
+          <div class="investor-card">
+            <div class="investor-logo" style="background: linear-gradient(135deg, #f59e0b, #ef4444);">BC</div>
+            <h4>Bharat Capital</h4>
+            <p>Seed Fund</p>
+            <div class="investor-tags">
+              <span>Bharat</span>
+              <span>MSME</span>
+            </div>
+          </div>
+          <div class="investor-card">
+            <div class="investor-logo" style="background: linear-gradient(135deg, #10b981, #06b6d4);">SP</div>
+            <h4>ScaleSpring Partners</h4>
+            <p>Growth Fund</p>
+            <div class="investor-tags">
+              <span>SaaS</span>
+              <span>Tech</span>
+            </div>
+          </div>
+          <div class="investor-card">
+            <div class="investor-logo" style="background: linear-gradient(135deg, #ec4899, #f43f5e);">FF</div>
+            <h4>Founders First Fund</h4>
+            <p>Angel Network</p>
+            <div class="investor-tags">
+              <span>All Sectors</span>
+            </div>
+          </div>
+          <div class="investor-card">
+            <div class="investor-logo" style="background: linear-gradient(135deg, #14b8a6, #22c55e);">MV</div>
+            <h4>Manthan Ventures</h4>
+            <p>Impact Fund</p>
+            <div class="investor-tags">
+              <span>Rural</span>
+              <span>AgriTech</span>
+            </div>
+          </div>
+          <div class="investor-card">
+            <div class="investor-logo" style="background: linear-gradient(135deg, #3b82f6, #6366f1);">NC</div>
+            <h4>NextGen Capital</h4>
+            <p>Micro VC</p>
+            <div class="investor-tags">
+              <span>Consumer</span>
+              <span>Health</span>
+            </div>
+          </div>
+        </div>
+        <div class="investor-cta">
+          <p>Are you an investor looking for the next big opportunity?</p>
+          <a class="btn btn-outline" href="#contact">
+            <i class="fa-solid fa-handshake"></i>
+            Partner with Us
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Startups -->
+    <section id="startups" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Showcase</span>
+          <h2>Featured Startups</h2>
+          <p class="section-desc">Discover promising startups from our community</p>
+        </div>
+        <div class="startups-grid">
+          <article class="startup-card">
+            <div class="startup-header">
+              <div class="startup-logo" style="background: linear-gradient(135deg, #ff6b6b, #feca57);">RK</div>
+              <div class="startup-badge featured">Featured</div>
+            </div>
+            <div class="startup-content">
+              <h3>RuralKart</h3>
+              <span class="startup-category">D2C Commerce</span>
+              <p>A Bharat-first marketplace helping local artisans and brands sell directly to urban consumers.</p>
+            </div>
+            <div class="startup-metrics">
+              <div><strong>₹15L</strong><span>MRR</span></div>
+              <div><strong>10K+</strong><span>Users</span></div>
+              <div><strong>Seed</strong><span>Stage</span></div>
+            </div>
+            <div class="startup-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Lucknow</span>
+              <a href="#" class="startup-link">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="startup-card hot">
+            <div class="startup-header">
+              <div class="startup-logo" style="background: linear-gradient(135deg, #26de81, #20bf6b);">AP</div>
+              <div class="startup-badge hot">🔥 Hot</div>
+            </div>
+            <div class="startup-content">
+              <h3>AgriPulse</h3>
+              <span class="startup-category">AgriTech / MSME</span>
+              <p>Data-driven advisory and input supply chain solutions for small and marginal farmers.</p>
+            </div>
+            <div class="startup-metrics">
+              <div><strong>₹25L</strong><span>MRR</span></div>
+              <div><strong>5K+</strong><span>Farmers</span></div>
+              <div><strong>Pre-A</strong><span>Stage</span></div>
+            </div>
+            <div class="startup-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Indore</span>
+              <a href="#" class="startup-link">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="startup-card">
+            <div class="startup-header">
+              <div class="startup-logo" style="background: linear-gradient(135deg, #a55eea, #8854d0);">FX</div>
+            </div>
+            <div class="startup-content">
+              <h3>ForgeX</h3>
+              <span class="startup-category">Manufacturing Tech</span>
+              <p>Smart production workflows and quality management for small factories and suppliers.</p>
+            </div>
+            <div class="startup-metrics">
+              <div><strong>₹8L</strong><span>MRR</span></div>
+              <div><strong>50+</strong><span>Factories</span></div>
+              <div><strong>Seed</strong><span>Stage</span></div>
+            </div>
+            <div class="startup-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Surat</span>
+              <a href="#" class="startup-link">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+        <div class="startups-cta">
+          <a class="btn btn-outline btn-lg" href="#apply">
+            <i class="fa-solid fa-plus"></i>
+            Add Your Startup
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About KaroStartup -->
+    <section id="karostartup" class="section section-alt">
+      <div class="container">
+        <div class="ks-grid">
+          <div class="ks-content">
+            <span class="section-tag">Powered By</span>
+            <h2>About KaroStartup</h2>
+            <p>
+              KaroStartup is one of India's leading startup media platforms, dedicated to sharing founder stories, startup news, and ecosystem insights for over 5 years.
+            </p>
+            <p>
+              With thousands of startup stories published and a growing community of entrepreneurs, we've built a trusted voice in the Indian startup ecosystem — now extending our mission with Karo Pitch.
+            </p>
+            <div class="ks-features">
+              <div class="ks-feature">
+                <i class="fa-solid fa-newspaper"></i>
+                <span>1000+ Stories Published</span>
+              </div>
+              <div class="ks-feature">
+                <i class="fa-solid fa-users"></i>
+                <span>Large Founder Community</span>
+              </div>
+              <div class="ks-feature">
+                <i class="fa-solid fa-award"></i>
+                <span>Trusted Media Platform</span>
+              </div>
+              <div class="ks-feature">
+                <i class="fa-solid fa-globe"></i>
+                <span>Pan-India Coverage</span>
+              </div>
+            </div>
+            <div class="ks-social">
+              <a href="https://www.instagram.com/karo_startup_/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/company/karo-startup/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="https://x.com/karo_startup" target="_blank" aria-label="X/Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="https://www.youtube.com/@karostartup" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              <a href="https://www.facebook.com/karostartup" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+          </div>
+          <div class="ks-visual">
+            <div class="ks-card">
+              <div class="ks-card-glow"></div>
+              <div class="ks-logo">
+                <svg viewBox="0 0 80 80" fill="none">
+                  <rect width="80" height="80" rx="16" fill="url(#ks-grad)"/>
+                  <text x="40" y="50" text-anchor="middle" fill="#fff" font-size="28" font-weight="800">KS</text>
+                  <defs><linearGradient id="ks-grad" x1="0" y1="0" x2="80" y2="80"><stop stop-color="#ff6b6b"/><stop offset="1" stop-color="#feca57"/></linearGradient></defs>
+                </svg>
+              </div>
+              <h3>KaroStartup</h3>
+              <p class="ks-tagline">Success Story of Founders Every Day</p>
+              <a class="btn" href="https://www.karostartup.com" target="_blank">
+                <i class="fa-solid fa-external-link"></i>
+                Visit Website
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Application Form -->
+    <section id="apply" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Apply</span>
+          <h2>Ready to Pitch Your Startup?</h2>
+          <p class="section-desc">Fill out the form below and we'll get back to you within 48 hours</p>
+        </div>
+        <div class="form-container">
+          <div class="form-decoration">
+            <div class="form-orb orb-1"></div>
+            <div class="form-orb orb-2"></div>
+          </div>
+          <form id="pitchForm" class="pitch-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="founderName">Founder Name *</label>
+                <input type="text" id="founderName" name="founderName" required placeholder="Your full name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="you@startup.com" />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="+91 98765 43210" />
+              </div>
+              <div class="form-group">
+                <label for="startupName">Startup Name *</label>
+                <input type="text" id="startupName" name="startupName" required placeholder="Your startup name" />
+              </div>
+              <div class="form-group">
+                <label for="category">Category *</label>
+                <select id="category" name="category" required>
+                  <option value="">Select category</option>
+                  <option value="d2c">D2C Brand</option>
+                  <option value="consumer">Consumer Startup</option>
+                  <option value="msme">MSME</option>
+                  <option value="saas">SaaS</option>
+                  <option value="manufacturing">Manufacturing</option>
+                  <option value="bharat">Bharat-focused</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="stage">Current Stage *</label>
+                <select id="stage" name="stage" required>
+                  <option value="">Select stage</option>
+                  <option value="idea">Idea Stage</option>
+                  <option value="mvp">MVP</option>
+                  <option value="early-revenue">Early Revenue</option>
+                  <option value="growth">Growth Stage</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="city">City *</label>
+                <input type="text" id="city" name="city" required placeholder="Your city" />
+              </div>
+              <div class="form-group">
+                <label for="funding">Funding Ask (₹)</label>
+                <input type="text" id="funding" name="funding" placeholder="e.g., ₹50 Lakhs" />
+              </div>
+              <div class="form-group full-width">
+                <label for="pitch">One-Line Pitch *</label>
+                <input type="text" id="pitch" name="pitch" required placeholder="Describe your startup in one line (max 100 chars)" maxlength="100" />
+              </div>
+              <div class="form-group full-width">
+                <label for="website">Website / Pitch Deck Link</label>
+                <input type="url" id="website" name="website" placeholder="https://yourstartup.com or Google Drive link" />
+              </div>
+              <div class="form-group full-width">
+                <label for="message">Tell Us More About Your Startup</label>
+                <textarea id="message" name="message" rows="4" placeholder="Share your traction, team background, and why you want to pitch..."></textarea>
+              </div>
+            </div>
+            <div class="form-footer">
+              <button type="submit" class="btn btn-lg btn-glow submit-btn">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Submit Application</span>
+                <div class="btn-loader"></div>
+              </button>
+              <p class="form-note">By submitting, you agree to be contacted by the Karo Pitch team.</p>
+            </div>
+          </form>
+          <div id="formSuccess" class="form-success hidden">
+            <div class="success-animation">
+              <svg class="checkmark" viewBox="0 0 52 52">
+                <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+                <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+              </svg>
+            </div>
+            <h3>Application Submitted! 🎉</h3>
+            <p>Thank you for applying to Karo Pitch. We'll review your application and get back to you within 48 hours.</p>
+            <a class="btn" href="#startups">Explore Other Startups</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h2>Get In Touch</h2>
+            <p>Have questions about Karo Pitch? Want to partner with us? We'd love to hear from you.</p>
+            <div class="contact-items">
+              <a href="mailto:business@karostartup.com" class="contact-item">
+                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <strong>Email</strong>
+                  <span>business@karostartup.com</span>
+                </div>
+              </a>
+              <a href="tel:+919315194393" class="contact-item">
+                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <strong>Phone</strong>
+                  <span>+91 93151 94393</span>
+                </div>
+              </a>
+              <a href="https://wa.me/919315194393" target="_blank" class="contact-item">
+                <div class="contact-icon whatsapp"><i class="fa-brands fa-whatsapp"></i></div>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <span>Chat with us</span>
+                </div>
+              </a>
+              <a href="https://www.instagram.com/karopitch/" target="_blank" class="contact-item">
+                <div class="contact-icon instagram"><i class="fa-brands fa-instagram"></i></div>
+                <div>
+                  <strong>Instagram</strong>
+                  <span>@karopitch</span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="partner-card">
+            <div class="partner-icon"><i class="fa-solid fa-rocket"></i></div>
+            <h3>Partner With Us</h3>
+            <p>Are you an investor, accelerator, or ecosystem partner? Let's collaborate to support Bharat's founders and build the next generation of Indian startups.</p>
+            <a class="btn btn-lg" href="mailto:business@karostartup.com?subject=Partnership Inquiry - Karo Pitch">
+              <i class="fa-solid fa-handshake"></i>
+              Become a Partner
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section cta-section">
+      <div class="cta-bg">
+        <div class="cta-gradient"></div>
+        <div class="cta-particles"></div>
+      </div>
+      <div class="container">
+        <div class="final-cta">
+          <h2>Your Startup Deserves to Be Seen.</h2>
+          <p>Join Karo Pitch and get the investor access, visibility, and support your startup needs to grow. Don't let your location limit your potential.</p>
+          <div class="cta-actions">
+            <a class="btn btn-lg btn-white" href="#apply">
+              <i class="fa-solid fa-rocket"></i>
+              Apply Now
+            </a>
+            <a class="btn btn-glass btn-lg" href="https://wa.me/919315194393?text=Hi, I'm interested in Karo Pitch" target="_blank">
+              <i class="fa-brands fa-whatsapp"></i>
+              Chat on WhatsApp
+            </a>
+          </div>
+          <div class="cta-trust">
+            <span>Trusted by founders from</span>
+            <div class="trust-cities">
+              <span>Jaipur</span>
+              <span>Lucknow</span>
+              <span>Indore</span>
+              <span>Surat</span>
+              <span>Bhopal</span>
+              <span>+20 cities</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#">
+            <div class="brand-mark">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M6 8L16 4L26 8V24L16 28L6 24V8Z" fill="url(#g2)"/><path d="M16 4V28M6 8L26 24M26 8L6 24" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><defs><linearGradient id="g2" x1="6" y1="4" x2="26" y2="28"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs></svg>
+            </div>
+            <span>Karo Pitch</span>
+          </a>
+          <p>India's most accessible startup pitch platform for Bharat entrepreneurs. Connecting founders with investors who believe in their vision.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/karopitch/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/company/karo-startup/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://x.com/karo_startup" target="_blank" aria-label="X/Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.youtube.com/@karostartup" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#about">About Karo Pitch</a>
+          <a href="#how">How It Works</a>
+          <a href="#categories">Who Can Apply</a>
+          <a href="#apply">Apply Now</a>
+        </div>
+        <div class="footer-links">
+          <h4>Connect</h4>
+          <a href="mailto:business@karostartup.com">Email Us</a>
+          <a href="https://wa.me/919315194393" target="_blank">WhatsApp</a>
+          <a href="tel:+919315194393">Call Us</a>
+          <a href="#contact">Contact Page</a>
+        </div>
+        <div class="footer-links">
+          <h4>KaroStartup</h4>
+          <a href="https://www.karostartup.com" target="_blank">Main Website</a>
+          <a href="https://www.karostartup.com/startup-stories" target="_blank">Startup Stories</a>
+          <a href="https://www.karostartup.com/partner-with-us" target="_blank">Partner With Us</a>
+          <a href="https://www.karostartup.com/contact-us" target="_blank">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Karo Pitch by KaroStartup. All rights reserved. Made with ❤️ for Bharat founders.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/919315194393?text=Hi, I'm interested in Karo Pitch" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
